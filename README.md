@@ -4,7 +4,7 @@
 
 <h1>Praktikum Analisis Desain Berorientasi Objek</h1>
 
-<p><em>Kumpulan artefak analisis dan desain: use case, tabel skenario, dan activity diagram</em></p>
+<p><em>Kumpulan artefak analisis dan desain: use case, tabel skenario, activity diagram, sequence diagram, dan class diagram</em></p>
 
 ![Kakas](https://img.shields.io/badge/Kakas-draw.io-F08705?logo=diagramsdotnet&logoColor=white)
 ![Notasi](https://img.shields.io/badge/Notasi-UML-informational)
@@ -37,6 +37,7 @@
   - [Pertemuan 4](#pertemuan-4--use-case-lanjutan-generalization-dan-collaboration)
   - [Pertemuan 5](#pertemuan-5--tabel-skenario-use-case)
   - [Pertemuan 6](#pertemuan-6--activity-diagram)
+  - [Pertemuan 7](#pertemuan-7--sequence-diagram-dan-class-diagram)
 
 **Keterangan status:** ✅ selesai / sudah diperiksa &nbsp;·&nbsp; ⬜ belum selesai &nbsp;·&nbsp; 🟡 sebagian selesai
 
@@ -48,7 +49,7 @@
 | 📂 `01_skenario/` | Orientasi kasus, skenario, dan kebutuhan per pertemuan per kasus |
 | 📂 `02_template/` | Metadata artefak per pertemuan |
 | 📂 `03_latihan_tools/P0N/{LAB,SIA}/` | Diagram latihan (drawio + PNG) dan deskripsi use case |
-| 📂 `04_model_analisis/P0N/{LAB,SIA}/` | Model analisis: tabel hubungan, diagram kumulatif, tabel skenario, activity diagram |
+| 📂 `04_model_analisis/P0N/{LAB,SIA}/` | Model analisis: tabel hubungan, diagram kumulatif, tabel skenario, activity diagram, sequence diagram, class diagram |
 | 📂 `06_laporan/` | Laporan singkat dan review jobsheet |
 
 ## 🧭 Peta artefak per pertemuan
@@ -110,6 +111,13 @@
 | Activity SIA (7 diagram) | `04_model_analisis/P06/SIA/` — `lihat_kalender`, `input_nilai`, `lihat_khs`, `kelola_data`, `tambah_data`, `ubah_data`, `hapus_data` (satu diagram per berkas) | ✅ |
 | Metadata | `02_template/P06_metadata_artefak_v01.md` | ✅ |
 | Logbook | `00_administrasi/P06_2406007_logbook_v01.md` | ✅ |
+
+### Pertemuan 7 : Sequence diagram dan class diagram
+
+| Item | Berkas | Status |
+|---|---|:-:|
+| Sequence LAB (3 diagram) | `04_model_analisis/P07/LAB/` — `peminjaman`, `keputusan`, `pengembalian` (`.drawio` + `.png` 300 DPI) | ✅ |
+| Class diagram LAB | `04_model_analisis/P07/LAB/P07_2406007_LAB_class_v01.drawio` + `.png` | ⬜ (berkas masih kosong) |
 
 ---
 

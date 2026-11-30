@@ -1,0 +1,377 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="LAB-UC11-Seq-Pengembalian">
+    <mxGraphModel dx="1414" dy="848" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="1900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Lifelines -->
+        <mxCell id="ll-petugas" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontFamily=Times New Roman;" value="Petugas Laboratorium" vertex="1">
+          <mxGeometry height="1770" width="120" x="40" y="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ll-sistem" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontFamily=Times New Roman;" value=":Sistem Peminjaman" vertex="1">
+          <mxGeometry height="1770" width="130" x="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="act-sistem-main" parent="ll-sistem" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontStyle=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="1630" width="10" x="60" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-self-konfirmasi" edge="1" parent="ll-sistem" source="act-sistem-main" style="endArrow=block;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=1;fontFamily=Times New Roman;edgeStyle=orthogonalEdgeStyle;curved=0;innerLoopWaypoints=1;" target="act-sistem-main" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="125" y="320" />
+              <mxPoint x="125" y="360" />
+            </Array>
+            <mxPoint x="70" y="320" as="sourcePoint" />
+            <mxPoint x="70" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="ll-pengembalian" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontFamily=Times New Roman;" value=":Pengembalian" vertex="1">
+          <mxGeometry height="1770" width="110" x="480" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="act-pengembalian-1" parent="ll-pengembalian" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontStyle=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="50" y="1045" as="geometry" />
+        </mxCell>
+        <mxCell id="act-pengembalian-2" parent="ll-pengembalian" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontStyle=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="50" y="1355" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ll-peminjaman" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontFamily=Times New Roman;" value=":Peminjaman" vertex="1">
+          <mxGeometry height="1770" width="110" x="690" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="act-peminjaman-1" parent="ll-peminjaman" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontStyle=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="50" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="act-peminjaman-2" parent="ll-peminjaman" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontStyle=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="50" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="act-peminjaman-3" parent="ll-peminjaman" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontStyle=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="50" y="1135" as="geometry" />
+        </mxCell>
+        <mxCell id="act-peminjaman-4" parent="ll-peminjaman" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontStyle=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="50" y="1450" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ll-peralatan" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontFamily=Times New Roman;" value=":Peralatan" vertex="1">
+          <mxGeometry height="1770" width="110" x="900" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="act-peralatan-1" parent="ll-peralatan" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontStyle=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="50" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="act-peralatan-2" parent="ll-peralatan" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontStyle=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="50" y="1260" as="geometry" />
+        </mxCell>
+
+        <!-- Step 1-4: Pilih peminjaman & tampilkan data -->
+        <mxCell id="msg-1" edge="1" parent="1" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=1;fontFamily=Times New Roman;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="100" y="145" as="sourcePoint" />
+            <mxPoint x="310" y="145" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="1. memilih peminjaman yang akan dikembalikan" vertex="1">
+          <mxGeometry height="30" width="190" x="110" y="112" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-2" edge="1" parent="1" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=1;fontFamily=Times New Roman;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="200" as="sourcePoint" />
+            <mxPoint x="740" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="ambilDataPeminjaman(): mengambil data peminjaman" vertex="1">
+          <mxGeometry height="28" width="270" x="335" y="168" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-3" edge="1" parent="1" style="endArrow=open;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;fontFamily=Times New Roman;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="740" y="250" as="sourcePoint" />
+            <mxPoint x="320" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="data peminjaman dan status" vertex="1">
+          <mxGeometry height="24" width="190" x="335" y="222" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-4" edge="1" parent="1" style="endArrow=open;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;fontFamily=Times New Roman;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="310" y="300" as="sourcePoint" />
+            <mxPoint x="100" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="2. menampilkan data peminjaman terpilih dan statusnya" vertex="1">
+          <mxGeometry height="30" width="190" x="110" y="266" as="geometry" />
+        </mxCell>
+
+        <!-- Step 3-4: Konfirmasi alat & jumlah -->
+        <mxCell id="msg-5" edge="1" parent="1" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=1;fontFamily=Times New Roman;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="100" y="360" as="sourcePoint" />
+            <mxPoint x="310" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="3. mengonfirmasi alat yang kembali dan jumlahnya" vertex="1">
+          <mxGeometry height="30" width="190" x="110" y="326" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="4. menampung konfirmasi dan memeriksa kesesuaian jumlah" vertex="1">
+          <mxGeometry height="36" width="190" x="382" y="382" as="geometry" />
+        </mxCell>
+
+        <!-- Alt Frame 1: Kesesuaian jumlah alat -->
+        <mxCell id="alt-jumlah" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=52;height=20;fontFamily=Times New Roman;" value="alt" vertex="1">
+          <mxGeometry height="140" width="350" x="35" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="alt-jumlah-div" parent="alt-jumlah" style="line;strokeWidth=1;dashed=1;labelPosition=center;verticalLabelPosition=bottom;align=left;verticalAlign=top;spacingLeft=20;spacingTop=15;html=1;whiteSpace=wrap;labelPerimeter=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="10" width="350" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="alt-jumlah-guard1" parent="alt-jumlah" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="[jumlah alat sesuai]" vertex="1">
+          <mxGeometry height="20" width="140" x="75" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="alt-jumlah-guard2" parent="alt-jumlah" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="[jumlah alat tidak sesuai]" vertex="1">
+          <mxGeometry height="20" width="160" x="75" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="alt-jumlah-lbl" parent="alt-jumlah" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="5. meminta petugas memeriksa kembali isian sebelum penyimpanan" vertex="1">
+          <mxGeometry height="30" width="195" x="75" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="alt-jumlah-ret" edge="1" parent="alt-jumlah" style="endArrow=open;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;fontFamily=Times New Roman;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="275" y="128" as="sourcePoint" />
+            <mxPoint x="65" y="128" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Step 6: Cek status peminjaman -->
+        <mxCell id="msg-7" edge="1" parent="1" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=1;fontFamily=Times New Roman;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="630" as="sourcePoint" />
+            <mxPoint x="740" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="6. cekStatus(): memeriksa status peminjaman" vertex="1">
+          <mxGeometry height="28" width="240" x="335" y="598" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-8" edge="1" parent="1" style="endArrow=open;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;fontFamily=Times New Roman;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="740" y="680" as="sourcePoint" />
+            <mxPoint x="320" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="status peminjaman" vertex="1">
+          <mxGeometry height="24" width="160" x="335" y="652" as="geometry" />
+        </mxCell>
+
+        <!-- Alt Frame 2: Status peminjaman -->
+        <mxCell id="alt-status" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=52;height=20;fontFamily=Times New Roman;" value="alt" vertex="1">
+          <mxGeometry height="1050" width="1010" x="25" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="alt-status-guard1" parent="alt-status" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="[status == Dipinjam]" vertex="1">
+          <mxGeometry height="20" width="140" x="85" y="8" as="geometry" />
+        </mxCell>
+
+        <!-- Ref Fragment: Periksa Kondisi Peralatan (LAB-UC12) -->
+        <mxCell id="ref-uc12" parent="alt-status" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=41;height=16;fontFamily=Times New Roman;" value="Ref" vertex="1">
+          <mxGeometry height="110" width="745" x="230" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="ref-uc12-title" parent="ref-uc12" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontStyle=1;fontFamily=Times New Roman;" value="Periksa Kondisi Peralatan (LAB-UC12)" vertex="1">
+          <mxGeometry height="20" width="260" x="75" y="2" as="geometry" />
+        </mxCell>
+        <mxCell id="msg-9" edge="1" parent="ref-uc12" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=1;fontFamily=Times New Roman;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="65" y="55" as="sourcePoint" />
+            <mxPoint x="695" y="55" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-9" parent="ref-uc12" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="7. periksaKondisi(): memeriksa kondisi peralatan" vertex="1">
+          <mxGeometry height="24" width="260" x="275" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="msg-10" edge="1" parent="ref-uc12" style="endArrow=open;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;fontFamily=Times New Roman;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="695" y="95" as="sourcePoint" />
+            <mxPoint x="65" y="95" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-10" parent="ref-uc12" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="pilihan kondisi (Baik, Rusak Ringan, Rusak Berat)" vertex="1">
+          <mxGeometry height="24" width="320" x="245" y="68" as="geometry" />
+        </mxCell>
+
+        <!-- Step 8-10: Pilih kondisi & simpan pencatatan -->
+        <mxCell id="msg-11" edge="1" parent="alt-status" style="endArrow=open;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;fontFamily=Times New Roman;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="285" y="195" as="sourcePoint" />
+            <mxPoint x="75" y="195" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-11" parent="alt-status" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="8. menampilkan pilihan kondisi peralatan" vertex="1">
+          <mxGeometry height="28" width="190" x="85" y="164" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-12" edge="1" parent="alt-status" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=1;fontFamily=Times New Roman;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="75" y="250" as="sourcePoint" />
+            <mxPoint x="285" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-12" parent="alt-status" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="9. memilih nilai kondisi peralatan" vertex="1">
+          <mxGeometry height="28" width="190" x="85" y="218" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-13" edge="1" parent="alt-status" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=1;fontFamily=Times New Roman;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="75" y="305" as="sourcePoint" />
+            <mxPoint x="285" y="305" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-13" parent="alt-status" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="10. menyimpan pencatatan pengembalian" vertex="1">
+          <mxGeometry height="28" width="190" x="85" y="274" as="geometry" />
+        </mxCell>
+
+        <!-- Alt Frame 3: Kondisi Peralatan -->
+        <mxCell id="alt-kondisi" parent="alt-status" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=52;height=20;fontFamily=Times New Roman;" value="alt" vertex="1">
+          <mxGeometry height="535" width="775" x="215" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="alt-kondisi-guard1" parent="alt-kondisi" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="[kondisi == Baik]" vertex="1">
+          <mxGeometry height="20" width="140" x="90" y="8" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-14" edge="1" parent="alt-kondisi" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=1;fontFamily=Times New Roman;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="65" as="sourcePoint" />
+            <mxPoint x="290" y="65" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-14" parent="alt-kondisi" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="11. catatPengembalian(): menyimpan tanggal kembali dan kondisi" vertex="1">
+          <mxGeometry height="32" width="195" x="90" y="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-15" edge="1" parent="alt-kondisi" style="endArrow=open;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;fontFamily=Times New Roman;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="290" y="105" as="sourcePoint" />
+            <mxPoint x="80" y="105" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-15" parent="alt-kondisi" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="pengembalian tercatat" vertex="1">
+          <mxGeometry height="24" width="160" x="90" y="78" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-16" edge="1" parent="alt-kondisi" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=1;fontFamily=Times New Roman;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="155" as="sourcePoint" />
+            <mxPoint x="500" y="155" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-16" parent="alt-kondisi" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="12. ubahStatus(): mengubah status peminjaman menjadi Selesai" vertex="1">
+          <mxGeometry height="32" width="220" x="275" y="120" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-17" edge="1" parent="alt-kondisi" style="endArrow=open;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;fontFamily=Times New Roman;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="500" y="195" as="sourcePoint" />
+            <mxPoint x="80" y="195" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-17" parent="alt-kondisi" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="status peminjaman Selesai" vertex="1">
+          <mxGeometry height="24" width="180" x="310" y="168" as="geometry" />
+        </mxCell>
+
+        <mxCell id="alt-kondisi-div" parent="alt-kondisi" style="line;strokeWidth=1;dashed=1;labelPosition=center;verticalLabelPosition=bottom;align=left;verticalAlign=top;spacingLeft=20;spacingTop=15;html=1;whiteSpace=wrap;labelPerimeter=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="10" width="775" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="alt-kondisi-guard2" parent="alt-kondisi" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="[kondisi == Rusak Ringan atau Rusak Berat]" vertex="1">
+          <mxGeometry height="20" width="280" x="90" y="226" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-18" edge="1" parent="alt-kondisi" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=1;fontFamily=Times New Roman;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="280" as="sourcePoint" />
+            <mxPoint x="710" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-18" parent="alt-kondisi" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="13. tandaiKondisi(): menandai kondisi pada data peralatan" vertex="1">
+          <mxGeometry height="28" width="290" x="330" y="250" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-19" edge="1" parent="alt-kondisi" style="endArrow=open;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;fontFamily=Times New Roman;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="710" y="320" as="sourcePoint" />
+            <mxPoint x="80" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-19" parent="alt-kondisi" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="kondisi pada data peralatan ditandai" vertex="1">
+          <mxGeometry height="24" width="240" x="350" y="294" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-20" edge="1" parent="alt-kondisi" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=1;fontFamily=Times New Roman;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="375" as="sourcePoint" />
+            <mxPoint x="290" y="375" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-20" parent="alt-kondisi" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="14. catatPengembalian(): tetap mencatat pengembalian tanpa denda" vertex="1">
+          <mxGeometry height="32" width="195" x="90" y="340" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-21" edge="1" parent="alt-kondisi" style="endArrow=open;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;fontFamily=Times New Roman;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="290" y="415" as="sourcePoint" />
+            <mxPoint x="80" y="415" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-21" parent="alt-kondisi" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="pengembalian tercatat tanpa denda" vertex="1">
+          <mxGeometry height="24" width="200" x="90" y="388" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-22" edge="1" parent="alt-kondisi" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=1;fontFamily=Times New Roman;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="470" as="sourcePoint" />
+            <mxPoint x="500" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-22" parent="alt-kondisi" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="15. ubahStatus(): mengubah status peminjaman menjadi Selesai" vertex="1">
+          <mxGeometry height="32" width="220" x="275" y="435" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg-23" edge="1" parent="alt-kondisi" style="endArrow=open;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;fontFamily=Times New Roman;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="500" y="510" as="sourcePoint" />
+            <mxPoint x="80" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-23" parent="alt-kondisi" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="status peminjaman Selesai" vertex="1">
+          <mxGeometry height="24" width="180" x="310" y="483" as="geometry" />
+        </mxCell>
+
+        <!-- Step 16: Ringkasan pengembalian -->
+        <mxCell id="msg-24" edge="1" parent="alt-status" style="endArrow=open;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;fontFamily=Times New Roman;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="285" y="925" as="sourcePoint" />
+            <mxPoint x="75" y="925" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-24" parent="alt-status" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="16. menampilkan ringkasan pengembalian dan konfirmasi" vertex="1">
+          <mxGeometry height="30" width="195" x="85" y="892" as="geometry" />
+        </mxCell>
+
+        <!-- Alt Status Divider & Branch 2: [status bukan Dipinjam] -->
+        <mxCell id="alt-status-div" parent="alt-status" style="line;strokeWidth=1;dashed=1;labelPosition=center;verticalLabelPosition=bottom;align=left;verticalAlign=top;spacingLeft=20;spacingTop=15;html=1;whiteSpace=wrap;labelPerimeter=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="10" width="1010" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="alt-status-guard2" parent="alt-status" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="[status bukan Dipinjam]" vertex="1">
+          <mxGeometry height="20" width="160" x="85" y="962" as="geometry" />
+        </mxCell>
+        <mxCell id="msg-25" edge="1" parent="alt-status" style="endArrow=open;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;fontFamily=Times New Roman;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="285" y="1030" as="sourcePoint" />
+            <mxPoint x="75" y="1030" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-25" parent="alt-status" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="17. menolak pencatatan dan menampilkan status peminjaman saat ini" vertex="1">
+          <mxGeometry height="34" width="195" x="85" y="984" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
