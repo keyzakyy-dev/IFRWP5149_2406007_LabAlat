@@ -117,7 +117,9 @@
 | Item | Berkas | Status |
 |---|---|:-:|
 | Sequence LAB (3 diagram) | `04_model_analisis/P07/LAB/` — `peminjaman`, `keputusan`, `pengembalian` (`.drawio` + `.png` 300 DPI) | ✅ |
+| Sequence SIA (Input Nilai → Lihat KHS) | `04_model_analisis/P07/SIA/P07_2406007_SIA_sequence_v01.drawio` + `.png` | ✅ |
 | Class diagram LAB | `04_model_analisis/P07/LAB/P07_2406007_LAB_class_v01.drawio` + `.png` | ⬜ (berkas masih kosong) |
+| Logbook | `00_administrasi/P07_2406007_logbook_v01.md` | ✅ |
 
 ---
 
