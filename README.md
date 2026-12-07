@@ -120,6 +120,8 @@
 | Sequence LAB (3 diagram) | `04_model_analisis/P07/LAB/` — `peminjaman`, `keputusan`, `pengembalian` (`.drawio` + `.png` 300 DPI) | ✅ |
 | Sequence SIA (Input Nilai → Lihat KHS) | `04_model_analisis/P07/SIA/P07_2406007_SIA_sequence_v01.drawio` + `.png` | ✅ |
 | Class diagram LAB | `04_model_analisis/P07/LAB/P07_2406007_LAB_class_v01.drawio` + `.png` | ⬜ (berkas masih kosong) |
+| Metadata | `02_template/P07_metadata_artefak_v01.md` | ✅ |
+| Review jobsheet | `06_laporan/P07_2406007_jobsheet_review_v01.md` (6 temuan) | ✅ |
 | Logbook | `00_administrasi/P07_2406007_logbook_v01.md` | ✅ |
 
 ### Pertemuan 8 : Class diagram desain
