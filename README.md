@@ -38,6 +38,7 @@
   - [Pertemuan 5](#pertemuan-5--tabel-skenario-use-case)
   - [Pertemuan 6](#pertemuan-6--activity-diagram)
   - [Pertemuan 7](#pertemuan-7--sequence-diagram-dan-class-diagram)
+  - [Pertemuan 8](#pertemuan-8--class-diagram-desain)
 
 **Keterangan status:** ✅ selesai / sudah diperiksa &nbsp;·&nbsp; ⬜ belum selesai &nbsp;·&nbsp; 🟡 sebagian selesai
 
@@ -120,6 +121,16 @@
 | Sequence SIA (Input Nilai → Lihat KHS) | `04_model_analisis/P07/SIA/P07_2406007_SIA_sequence_v01.drawio` + `.png` | ✅ |
 | Class diagram LAB | `04_model_analisis/P07/LAB/P07_2406007_LAB_class_v01.drawio` + `.png` | ⬜ (berkas masih kosong) |
 | Logbook | `00_administrasi/P07_2406007_logbook_v01.md` | ✅ |
+
+### Pertemuan 8 : Class diagram desain
+
+| Item | Berkas | Status |
+|---|---|:-:|
+| Class diagram desain LAB | `04_model_analisis/P08/LAB/P08_2406007_LAB_class_v01.drawio` + `.png` (300 DPI) | ✅ |
+| Class diagram desain SIA | `04_model_analisis/P08/SIA/P08_2406007_SIA_class_v01.drawio` + `.png` (300 DPI) | ✅ |
+| Metadata | `02_template/P08_metadata_artefak_v01.md` | ✅ |
+| Review jobsheet | `06_laporan/P08_2406007_jobsheet_review_v01.md` (6 temuan) | ✅ |
+| Logbook | `00_administrasi/P08_2406007_logbook_v01.md` | ✅ (LAB 12/12, SIA 11/11) |
 
 ---
 

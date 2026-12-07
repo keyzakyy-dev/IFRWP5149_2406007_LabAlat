@@ -1,0 +1,408 @@
+<mxfile host="Electron" modified="2026-12-07T10:00:00.000Z" agent="draw.io" version="24.7.17" type="device">
+  <diagram name="P08 LAB Class Diagram Final v01" id="P08-LAB-Class-v01">
+    <mxGraphModel dx="1660" dy="1220" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1660" pageHeight="1220" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Judul Diagram -->
+        <mxCell id="title-diagram" value="P08 LAB Class Diagram Final v01" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="520" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle-author" value="2406007 — Sayyid Dzaky Farhan | OMG UML 2.5.1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="18" width="560" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Package Aktor (di luar package LabAlat) -->
+        <mxCell id="pkg-aktor-tab" value="Aktor (Luar Sistem)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.2;fontFamily=Helvetica;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="40" y="58" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg-aktor-body" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;strokeWidth=1.2;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="480" height="900" as="geometry" />
+        </mxCell>
+
+        <!-- Package LabAlat -->
+        <mxCell id="pkg-labalat-tab" value="LabAlat" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.2;fontFamily=Helvetica;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="650" y="58" width="150" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg-labalat-body" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;strokeWidth=1.2;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry x="650" y="90" width="970" height="900" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== AKTOR CLASSES (DI LUAR LABALAT) ==================== -->
+
+        <!-- Class Aktor: Mahasiswa -->
+        <mxCell id="cls-mahasiswa" value="Mahasiswa" style="swimlane;fontStyle=1;align=left;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=34;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;spacingLeft=10;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.2;fontFamily=Helvetica;fontSize=13;fontColor=#1a1a1a;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="60" y="114" width="210" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-mhs-attr1" value="- nim: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-mahasiswa">
+          <mxGeometry y="34" width="210" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-mhs-sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#b85450;" vertex="1" parent="cls-mahasiswa">
+          <mxGeometry y="60" width="210" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-mhs-m1" value="+ cetakBuktiPengajuan(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-mahasiswa">
+          <mxGeometry y="68" width="210" height="34" as="geometry" />
+        </mxCell>
+
+        <!-- Class Aktor: Dosen -->
+        <mxCell id="cls-dosen" value="Dosen" style="swimlane;fontStyle=1;align=left;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=34;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;spacingLeft=10;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.2;fontFamily=Helvetica;fontSize=13;fontColor=#1a1a1a;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="290" y="114" width="210" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-dosen-attr1" value="- nidn: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-dosen">
+          <mxGeometry y="34" width="210" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-dosen-sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#b85450;" vertex="1" parent="cls-dosen">
+          <mxGeometry y="60" width="210" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-dosen-m1" value="&lt;i&gt;(mewarisi method Peminjam)&lt;/i&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#666666;" vertex="1" parent="cls-dosen">
+          <mxGeometry y="68" width="210" height="34" as="geometry" />
+        </mxCell>
+
+        <!-- Class Aktor: Peminjam (Umum) -->
+        <mxCell id="cls-peminjam" value="Peminjam" style="swimlane;fontStyle=1;align=left;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=34;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;spacingLeft=10;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.2;fontFamily=Helvetica;fontSize=13;fontColor=#1a1a1a;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="140" y="264" width="280" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peminjam-attr1" value="- idPeminjam: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peminjam">
+          <mxGeometry y="34" width="280" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peminjam-attr2" value="- nama: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peminjam">
+          <mxGeometry y="60" width="280" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peminjam-sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#b85450;" vertex="1" parent="cls-peminjam">
+          <mxGeometry y="86" width="280" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peminjam-m1" value="+ lihatKetersediaan(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peminjam">
+          <mxGeometry y="94" width="280" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peminjam-m2" value="+ ajukanPeminjaman(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peminjam">
+          <mxGeometry y="120" width="280" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- Generalization: Mahasiswa & Dosen -> Peminjam -->
+        <mxCell id="rel-gen-mhs-peminjam" value="" style="endArrow=block;endFill=0;endSize=12;html=1;strokeColor=#1a1a1a;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.32;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls-mahasiswa" target="cls-peminjam">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="165" y="240" />
+              <mxPoint x="230" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-gen-dosen-peminjam" value="" style="endArrow=block;endFill=0;endSize=12;html=1;strokeColor=#1a1a1a;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.68;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls-dosen" target="cls-peminjam">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="395" y="240" />
+              <mxPoint x="330" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Class Aktor: KepalaLaboratorium -->
+        <mxCell id="cls-kepala" value="KepalaLaboratorium" style="swimlane;fontStyle=1;align=left;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=34;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;spacingLeft=10;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.2;fontFamily=Helvetica;fontSize=13;fontColor=#1a1a1a;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="100" y="446" width="360" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-kepala-attr1" value="- idKepalaLab: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-kepala">
+          <mxGeometry y="34" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-kepala-attr2" value="- nama: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-kepala">
+          <mxGeometry y="60" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-kepala-sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#b85450;" vertex="1" parent="cls-kepala">
+          <mxGeometry y="86" width="360" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-kepala-m1" value="+ lihatLaporanPeminjaman(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-kepala">
+          <mxGeometry y="94" width="360" height="28" as="geometry" />
+        </mxCell>
+
+        <!-- Class Aktor: PetugasLaboratorium -->
+        <mxCell id="cls-petugas" value="PetugasLaboratorium" style="swimlane;fontStyle=1;align=left;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=34;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;spacingLeft=10;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.2;fontFamily=Helvetica;fontSize=13;fontColor=#1a1a1a;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="100" y="596" width="360" height="174" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-petugas-attr1" value="- idPetugas: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-petugas">
+          <mxGeometry y="34" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-petugas-attr2" value="- nama: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-petugas">
+          <mxGeometry y="60" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-petugas-sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#b85450;" vertex="1" parent="cls-petugas">
+          <mxGeometry y="86" width="360" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-petugas-m1" value="+ kelolaDataPeralatan(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-petugas">
+          <mxGeometry y="94" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-petugas-m2" value="+ prosesKeputusanPeminjaman(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-petugas">
+          <mxGeometry y="120" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-petugas-m3" value="+ catatPengembalian(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-petugas">
+          <mxGeometry y="146" width="360" height="28" as="geometry" />
+        </mxCell>
+
+        <!-- Catatan Tanggung Jawab Aktor (di dalam package Aktor) -->
+        <mxCell id="note-resp-aktor" value="&lt;b&gt;Tanggung jawab Aktor (Luar Sistem):&lt;/b&gt;&lt;br&gt;• &lt;b&gt;Peminjam:&lt;/b&gt; peran umum yang melihat ketersediaan peralatan dan mengajukan peminjaman.&lt;br&gt;• &lt;b&gt;Mahasiswa:&lt;/b&gt; bentuk khusus Peminjam yang juga mencetak bukti pengajuan (LAB-UC05).&lt;br&gt;• &lt;b&gt;Dosen:&lt;/b&gt; bentuk khusus Peminjam yang mewarisi fungsi lihat ketersediaan dan ajukan peminjaman.&lt;br&gt;• &lt;b&gt;KepalaLaboratorium:&lt;/b&gt; melihat laporan peminjaman peralatan pada periode tertentu (LAB-UC07).&lt;br&gt;• &lt;b&gt;PetugasLaboratorium:&lt;/b&gt; mengelola data peralatan, memproses keputusan, dan mencatat pengembalian." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=14;spacingTop=8;spacingBottom=8;fontFamily=Helvetica;fontSize=10;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="60" y="816" width="440" height="154" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== DOMAIN CLASSES (DI DALAM LABALAT) ==================== -->
+
+        <!-- Class: Peminjaman -->
+        <mxCell id="cls-peminjaman" value="Peminjaman" style="swimlane;fontStyle=1;align=left;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;spacingLeft=10;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.2;fontFamily=Helvetica;fontSize=13;fontColor=#1a1a1a;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="690" y="218" width="380" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peminjaman-attr1" value="- nomorPengajuan: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peminjaman">
+          <mxGeometry y="36" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peminjaman-attr2" value="- status: StatusPeminjaman" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peminjaman">
+          <mxGeometry y="62" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peminjaman-sep1" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" vertex="1" parent="cls-peminjaman">
+          <mxGeometry y="88" width="380" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peminjaman-m1" value="+ ajukan(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peminjaman">
+          <mxGeometry y="96" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peminjaman-m2" value="+ prosesKeputusan(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peminjaman">
+          <mxGeometry y="122" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peminjaman-sep2" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" vertex="1" parent="cls-peminjaman">
+          <mxGeometry y="148" width="380" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peminjaman-rule" value="aturan: pengembalian hanya bila status Dipinjam; berakhir Selesai" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peminjaman">
+          <mxGeometry y="156" width="380" height="34" as="geometry" />
+        </mxCell>
+
+        <!-- Class: Peralatan -->
+        <mxCell id="cls-peralatan" value="Peralatan" style="swimlane;fontStyle=1;align=left;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;spacingLeft=10;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.2;fontFamily=Helvetica;fontSize=13;fontColor=#1a1a1a;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1280" y="218" width="300" height="252" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peralatan-attr1" value="- ketersediaan: boolean" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peralatan">
+          <mxGeometry y="36" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peralatan-attr2" value="- kondisi: KondisiPeralatan" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peralatan">
+          <mxGeometry y="62" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peralatan-attr3" value="- keadaan: boolean" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peralatan">
+          <mxGeometry y="88" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peralatan-sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" vertex="1" parent="cls-peralatan">
+          <mxGeometry y="114" width="300" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peralatan-m1" value="+ tambah(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peralatan">
+          <mxGeometry y="122" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peralatan-m2" value="+ ubah(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peralatan">
+          <mxGeometry y="148" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peralatan-m3" value="+ hapus(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peralatan">
+          <mxGeometry y="174" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peralatan-m4" value="+ periksaKetersediaan(): boolean" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peralatan">
+          <mxGeometry y="200" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-peralatan-m5" value="+ periksaKondisi(): KondisiPeralatan" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-peralatan">
+          <mxGeometry y="226" width="300" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- Class: Pengembalian -->
+        <mxCell id="cls-pengembalian" value="Pengembalian" style="swimlane;fontStyle=1;align=left;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;spacingLeft=10;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.2;fontFamily=Helvetica;fontSize=13;fontColor=#1a1a1a;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="690" y="538" width="380" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-pengembalian-attr1" value="- tanggalKembali: Date" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-pengembalian">
+          <mxGeometry y="36" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-pengembalian-attr2" value="- kondisiSaatKembali: KondisiPeralatan" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-pengembalian">
+          <mxGeometry y="62" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-pengembalian-sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" vertex="1" parent="cls-pengembalian">
+          <mxGeometry y="88" width="380" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-pengembalian-m1" value="+ catatPengembalian(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="cls-pengembalian">
+          <mxGeometry y="96" width="380" height="32" as="geometry" />
+        </mxCell>
+
+        <!-- Enumeration: StatusPeminjaman -->
+        <mxCell id="enum-status-peminjaman" value="&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;br&gt;StatusPeminjaman" style="swimlane;fontStyle=1;align=left;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;spacingLeft=10;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.2;fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="690" y="732" width="380" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="enum-sp-1" value="Menunggu Keputusan" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="enum-status-peminjaman">
+          <mxGeometry y="44" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="enum-sp-2" value="Ditolak" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="enum-status-peminjaman">
+          <mxGeometry y="70" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="enum-sp-3" value="Dipinjam" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="enum-status-peminjaman">
+          <mxGeometry y="96" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="enum-sp-4" value="Selesai" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="enum-status-peminjaman">
+          <mxGeometry y="122" width="380" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- Enumeration: KondisiPeralatan -->
+        <mxCell id="enum-kondisi-peralatan" value="&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;br&gt;KondisiPeralatan" style="swimlane;fontStyle=1;align=left;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;spacingLeft=10;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.2;fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1280" y="732" width="300" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="enum-kp-1" value="Baik" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="enum-kondisi-peralatan">
+          <mxGeometry y="44" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="enum-kp-2" value="Rusak Ringan" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="enum-kondisi-peralatan">
+          <mxGeometry y="70" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="enum-kp-3" value="Rusak Berat" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="enum-kondisi-peralatan">
+          <mxGeometry y="96" width="300" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- Catatan Tanggung Jawab LabAlat (di dalam package LabAlat) -->
+        <mxCell id="note-resp-labalat" value="&lt;b&gt;Tanggung jawab LabAlat:&lt;/b&gt;&lt;br&gt;• &lt;b&gt;Peralatan:&lt;/b&gt; menyimpan data peralatan dan ketersediaannya serta memeriksa ketersediaan dan kondisi.&lt;br&gt;• &lt;b&gt;Peminjaman:&lt;/b&gt; menyimpan pengajuan peminjaman dan statusnya serta memproses keputusan peminjaman.&lt;br&gt;• &lt;b&gt;Pengembalian:&lt;/b&gt; mencatat kejadian pengembalian beserta tanggal kembali dan kondisi peralatan." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=16;spacingTop=8;spacingBottom=8;fontFamily=Helvetica;fontSize=10.5;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="690" y="896" width="890" height="74" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== RELASI DOMAIN DI DALAM LABALAT ==================== -->
+
+        <!-- Association: Peminjaman - Peralatan -->
+        <mxCell id="rel-assoc-peminjaman-peralatan" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#1a1a1a;strokeWidth=1.2;exitX=1;exitY=0.3368;exitDx=0;exitDy=0;entryX=0;entryY=0.254;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls-peminjaman" target="cls-peralatan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-assoc-mult-peminjaman" value="0..*" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="258" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-assoc-mult-peralatan" value="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="1246" y="258" width="24" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-assoc-name" value="merujuk peralatan yang dipinjam" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="1075" y="290" width="200" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- Composition: Peminjaman -> Pengembalian -->
+        <mxCell id="rel-comp-peminjaman-pengembalian" value="" style="endArrow=none;startArrow=diamondThin;startFill=1;startSize=18;html=1;strokeColor=#1a1a1a;strokeWidth=1.2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls-peminjaman" target="cls-pengembalian">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-comp-mult-peminjaman" value="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="896" y="420" width="24" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-comp-name" value="mencatat pengembalian dari" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="896" y="464" width="180" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-comp-mult-pengembalian" value="0..1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="896" y="508" width="36" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== RELASI AKTOR -> LABALAT (ZERO CROSSING) ==================== -->
+
+        <!-- 1. Peminjam -> Peralatan (melihat ketersediaan) -->
+        <mxCell id="rel-peminjam-peralatan" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#444444;strokeWidth=1.1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.18;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls-peminjam" target="cls-peralatan">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="542" y="290" />
+              <mxPoint x="542" y="148" />
+              <mxPoint x="1430" y="148" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-peminjam-peralatan-m1" value="0..*" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="430" y="268" width="30" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-peminjam-peralatan-m2" value="0..*" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="1438" y="192" width="30" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-peminjam-peralatan-name" value="melihat ketersediaan" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="960" y="124" width="140" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- 2. Peminjam -> Peminjaman (mengajukan) -->
+        <mxCell id="rel-peminjam-peminjaman" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#444444;strokeWidth=1.1;exitX=1;exitY=0.452;exitDx=0;exitDy=0;entryX=0;entryY=0.5895;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls-peminjam" target="cls-peminjaman">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-peminjam-peminjaman-m1" value="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="430" y="308" width="24" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-peminjam-peminjaman-m2" value="0..*" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="656" y="308" width="30" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-peminjam-peminjaman-name" value="mengajukan" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="536" y="308" width="90" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- 3. KepalaLaboratorium -> Peminjaman (melihat laporan) -->
+        <mxCell id="rel-kepala-peminjaman" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#444444;strokeWidth=1.1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.45;exitDx=0;exitDy=0;entryX=0;entryY=0.7684;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls-kepala" target="cls-peminjaman">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="554" y="501" />
+              <mxPoint x="554" y="364" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-kepala-peminjaman-m1" value="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="468" y="480" width="24" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-kepala-peminjaman-m2" value="0..*" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="656" y="344" width="30" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-kepala-peminjaman-name" value="melihat laporan" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="560" y="344" width="86" height="18" as="geometry" />
+        </mxCell>
+
+        <!-- 4. PetugasLaboratorium -> Peminjaman (memproses keputusan) -->
+        <mxCell id="rel-petugas-peminjaman" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#444444;strokeWidth=1.1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.14;exitDx=0;exitDy=0;entryX=0;entryY=0.9368;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls-petugas" target="cls-peminjaman">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="620" />
+              <mxPoint x="600" y="396" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-petugas-peminjaman-m1" value="0..1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="468" y="600" width="30" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-petugas-peminjaman-m2" value="0..*" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="656" y="376" width="30" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-petugas-peminjaman-name" value="memproses&lt;br&gt;keputusan" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="526" y="544" width="68" height="28" as="geometry" />
+        </mxCell>
+
+        <!-- 5. PetugasLaboratorium -> Pengembalian (mencatat) -->
+        <mxCell id="rel-petugas-pengembalian" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#444444;strokeWidth=1.1;exitX=1;exitY=0.31;exitDx=0;exitDy=0;entryX=0;entryY=0.875;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls-petugas" target="cls-pengembalian">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-petugas-pengembalian-m1" value="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="468" y="630" width="24" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-petugas-pengembalian-m2" value="0..*" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="656" y="630" width="30" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-petugas-pengembalian-name" value="mencatat" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="546" y="652" width="78" height="18" as="geometry" />
+        </mxCell>
+
+        <!-- 6. PetugasLaboratorium -> Peralatan (mengelola) -->
+        <mxCell id="rel-petugas-peralatan" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#444444;strokeWidth=1.1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.58;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls-petugas" target="cls-peralatan">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1430" y="697" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-petugas-peralatan-m1" value="1..*" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="468" y="676" width="30" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-petugas-peralatan-m2" value="0..*" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="1438" y="480" width="30" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-petugas-peralatan-name" value="mengelola" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="674" width="90" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== CATATAN BAWAH (PARAGRAF UTUH + LEGENDA) ==================== -->
+
+        <!-- Catatan 1: Keputusan Relasi, Multiplisitas, dan Batasan Model (Paragraf) -->
+        <mxCell id="note-relasi-mult" value="Keputusan relasi, multiplisitas, dan batasan model: Class aktor ditempatkan terpisah di luar package LabAlat (dalam package Aktor) sebagai representasi peran eksternal dari diagram use case P04, dengan generalization Mahasiswa dan Dosen menuju Peminjam (Mahasiswa mewarisi fungsi Peminjam ditambah cetak bukti pengajuan pada LAB-UC05). Peminjam berasosiasi dengan Peralatan (0..*–0..*, melihat ketersediaan) dan Peminjaman (1–0..*, mengajukan), KepalaLaboratorium berasosiasi dengan Peminjaman (1–0..*, melihat laporan), sedangkan PetugasLaboratorium berasosiasi dengan Peminjaman (0..1–0..*, memproses keputusan), Pengembalian (1–0..*, mencatat), dan Peralatan (1..*–0..*, mengelola). Di dalam LabAlat, Peminjaman berasosiasi dengan Peralatan (0..* di ujung Peminjaman, 1 di ujung Peralatan) karena Peralatan hidup mandiri tanpa Peminjaman (LAB-UC01, LAB-UC02), satu Peminjaman merujuk tepat satu Peralatan (Tabel 5.1 langkah 1, 2, dan 6), dan satu Peralatan dapat dirujuk banyak Peminjaman sepanjang waktu setelah dikembalikan (LAB-UC11). Peminjaman dan Pengembalian dihubungkan dengan composition (1 di ujung Peminjaman, 0..1 di ujung Pengembalian) karena menurut uji ketergantungan daur hidup Pengembalian tidak bermakna tanpa Peminjaman yang dikembalikannya (Tabel 7.3 P07), setiap Pengembalian terjadi atas tepat satu Peminjaman, dan satu Peminjaman memiliki paling banyak satu Pengembalian saat berstatus Dipinjam hingga berakhir Selesai. Tidak ada aggregation maupun generalization antar class domain di dalam LabAlat, serta Bukti Pengajuan dan Laporan Peminjaman tetap bukan class karena merupakan dokumen keluaran hasil baca." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=16;spacingTop=8;spacingBottom=8;fontFamily=Helvetica;fontSize=10.5;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1008" width="1580" height="114" as="geometry" />
+        </mxCell>
+
+        <!-- Legenda -->
+        <mxCell id="note-legenda" value="&lt;b&gt;Legenda:&lt;/b&gt; kotak class terdiri atas tiga bagian, yaitu nama class, atribut, dan method atau tanggung jawab. Setiap atribut ditulis dengan tipe sesudah titik dua (misalnya - status: StatusPeminjaman) dan setiap method ditulis dengan tipe kembali sesudah titik dua (misalnya + periksaKetersediaan(): boolean). Tanda - berarti private dan tanda + berarti public. Garis tanpa mata panah adalah asosiasi; garis berujung berlian terisi adalah composition; garis berujung segitiga kosong adalah generalization; angka di ujung garis adalah multiplisitas; package Aktor (merah muda) memisahkan peran di luar sistem dari package LabAlat (biru) yang berisi class domain; kotak berlabel &amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt; memuat nilai tetap." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=16;spacingTop=8;spacingBottom=8;fontFamily=Helvetica;fontSize=10.5;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1136" width="1580" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
